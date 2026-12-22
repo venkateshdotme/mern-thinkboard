@@ -20,9 +20,7 @@ export const getANote = async (req, res) => {
       return res.status(404).json({ message: "Note not found" });
     }
 
-    res.status(200).json({
-      data: note,
-    });
+    res.status(200).json(note);
   } catch (error) {
     console.error("Error while retrieving data: ", error);
     res.status(500).json({
